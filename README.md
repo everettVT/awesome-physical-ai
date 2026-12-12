@@ -220,6 +220,7 @@ VLA evaluation, sim-to-real, terminal and agent benchmarks.
 - [stepjam/RLBench](https://github.com/stepjam/RLBench) — Large-scale robot learning benchmark (100+ tasks).
 - [mees/calvin](https://github.com/mees/calvin) — Language-conditioned long-horizon manipulation benchmark.
 - [StanfordVL/BEHAVIOR-1K](https://github.com/StanfordVL/BEHAVIOR-1K) — 1,000 everyday household activities as an embodied AI benchmark.
+- [CLICKPCLICK/modo-sim](https://github.com/CLICKPCLICK/modo-sim) — MuJoCo Push-T/Push-L benchmark that checks whether learned world models rank policies like physics.
 
 ## Orchestration & deployment
 
