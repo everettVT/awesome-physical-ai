@@ -202,6 +202,7 @@ Robot datasets, synthetic data, data processing for Physical AI.
 - [facebookresearch/Ego4d](https://github.com/facebookresearch/Ego4d) — Massive egocentric video dataset; human demonstrations at world scale.
 - [google-research/rlds](https://github.com/google-research/rlds) — Reinforcement Learning Datasets: the episodic data format under Open X-Embodiment.
 - [voxel51/fiftyone](https://github.com/voxel51/fiftyone) — Curate and debug visual datasets and models.
+- [KalanosAI/kalanos](https://github.com/KalanosAI/kalanos) — Audit LeRobot, HDF5, and MCAP/ROS 2 recordings locally for signal, timing, and camera issues before training.
 
 ## Evaluation & benchmarks
 
