@@ -84,6 +84,7 @@ Video prediction, latent imagination, environment modeling.
 - [facebookresearch/vjepa2](https://github.com/facebookresearch/vjepa2) — V-JEPA 2: self-supervised video world models, Meta's bet on predictive latents over pixels.
 - [eloialonso/diamond](https://github.com/eloialonso/diamond) — DIAMOND: RL agents trained inside a diffusion world model.
 - [1x-technologies/1xgpt](https://github.com/1x-technologies/1xgpt) — 1X's world-modeling challenge for humanoid robots, with real robot video data.
+- [awwkl/ZWM](https://github.com/awwkl/ZWM) — Zero-shot estimates of motion, depth and object boundaries from a masked video predictor.
 
 ## Training & RL infrastructure
 
